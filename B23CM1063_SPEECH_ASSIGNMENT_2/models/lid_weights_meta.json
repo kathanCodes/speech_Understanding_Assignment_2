@@ -1,0 +1,36 @@
+{
+  "model_type": "SVC_RBF",
+  "C": 50.0,
+  "gamma": "scale",
+  "kernel": "rbf",
+  "n_support_vectors": 626,
+  "feature_dim": 276,
+  "n_classes": 2,
+  "classes": [
+    0,
+    1
+  ],
+  "class_names": [
+    "Hindi",
+    "English"
+  ],
+  "intercept": [
+    0.2579786461044429
+  ],
+  "macro_f1": 0.8582447362935168,
+  "macro_precision": 0.8592314118629908,
+  "macro_recall": 0.8583333333333334,
+  "scaler_mean_shape": [
+    276
+  ],
+  "scaler_var_shape": [
+    276
+  ],
+  "frame_sec": 1.0,
+  "hop_sec": 0.5,
+  "sample_rate_hz": 16000,
+  "mfcc_n": 40,
+  "chroma_n": 12,
+  "spectral_extras": 12,
+  "note": "Dual coefficients and support vectors stored in lid_weights.npz"
+}

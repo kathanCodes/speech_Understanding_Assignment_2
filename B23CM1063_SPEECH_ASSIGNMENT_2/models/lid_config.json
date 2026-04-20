@@ -1,0 +1,23 @@
+{
+  "lid_pickle_path": "/content/working/output/models/lid_weights.pkl",
+  "lid_npz_path": "/content/working/output/models/lid_weights.npz",
+  "lid_json_path": "/content/working/output/models/lid_weights_meta.json",
+  "speaker_emb_path": "/content/working/output/models/speaker_embedding.npy",
+  "f0_warped_path": "/content/working/output/models/f0_warped.npy",
+  "en_warped_path": "/content/working/output/models/en_warped.npy",
+  "warp_path_path": "/content/working/output/models/warp_path.npy",
+  "audio_out_dir": "/content/working/output/audio",
+  "sample_rate": 16000,
+  "tts_sample_rate": 22050,
+  "frame_sec": 1.0,
+  "hop_sec": 0.5,
+  "logit_boost_val": 2.5,
+  "boost_terms": [
+    "MFCC",
+    "spectrogram",
+    "prosody",
+    "HMM",
+    "Whisper",
+    "cepstrum"
+  ]
+}

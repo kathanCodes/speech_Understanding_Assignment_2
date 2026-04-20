@@ -1,0 +1,29 @@
+# Core Data Science & Audio Processing
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+librosa
+soundfile
+
+# Speech Recognition & NLP
+openai-whisper
+jiwer
+nltk
+
+# Audio Enhancement & Manipulation
+noisereduce
+deepfilternet
+dtw-python
+
+# Phonetics & Text-to-Speech
+phonemizer
+speechbrain
+coqui-tts
+
+# --- Important Note on PyTorch ---
+# To ensure compatibility with the CUDA 12.4 environment specified in the pipeline, 
+# PyTorch should be installed via the following specific wheel rather than standard pip:
+# pip install torch==2.4.0 torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
